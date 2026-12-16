@@ -1,101 +1,101 @@
-# SPMO holdings as of 2026-12-14; weight_pct is percentage points
+# SPMO holdings as of 2026-12-15; weight_pct is percentage points
 symbol	company	weight_pct
-AAPL	Apple Inc	11.178700
-MU	Micron Technology Inc	8.213932
-JNJ	Johnson & Johnson	5.502175
-AMD	Advanced Micro Devices Inc	4.679255
-GOOGL	Alphabet Inc	4.639969
-GOOG	Alphabet Inc	3.717890
-XOM	ExxonMobil Holdings Corp	3.517058
-CSCO	Cisco Systems Inc	3.162252
-INTC	Intel Corp	2.982396
-MRK	Merck & Co Inc	2.549638
-PANW	Palo Alto Networks Inc	2.338164
-KO	Coca-Cola Co/The	2.049690
-AMAT	Applied Materials Inc	2.006424
-LRCX	Lam Research Corp	1.981987
-UNH	UnitedHealth Group Inc	1.784960
-CAT	Caterpillar Inc	1.642382
-STX	Seagate Technology Holdings PLC	1.609593
-WDC	Western Digital Corp	1.536832
-RTX	RTX Corp	1.422669
-SNDK	Sandisk Corp	1.360239
-WELL	Welltower Inc	1.126197
-MS	Morgan Stanley	1.118844
-GS	Goldman Sachs Group Inc/The	1.112954
-KLAC	KLA Corp	1.032856
-ADI	Analog Devices Inc	0.941785
-VLO	Valero Energy Corp	0.941086
-C	Citigroup Inc	0.924496
-MPC	Marathon Petroleum Corp	0.752122
-DELL	Dell Technologies Inc	0.747459
-CVS	CVS Health Corp	0.723376
-MRVL	Marvell Technology Inc	0.722709
-BMY	Bristol-Myers Squibb Co	0.714686
-CB	Chubb Ltd	0.704038
-BNY	Bank of New York Mellon Corp/The	0.702908
-PLD	Prologis Inc	0.690803
-PSX	Phillips 66	0.689807
-LITE	Lumentum Holdings Inc	0.688520
-LMT	Lockheed Martin Corp	0.651071
-PH	Parker-Hannifin Corp	0.564303
-ROST	Ross Stores Inc	0.555440
-HWM	Howmet Aerospace Inc	0.552525
-CSX	CSX Corp	0.532020
-TRV	Travelers Cos Inc/The	0.524711
-SPG	Simon Property Group Inc	0.521303
-USB	US Bancorp	0.498614
-FDX	FedEx Corp	0.482120
-MAR	Marriott International Inc/MD	0.467834
-GM	General Motors Co	0.455922
-GLW	Corning Inc	0.455664
-PWR	Quanta Services Inc	0.453474
-TRGP	Targa Resources Corp	0.445112
-MNST	Monster Beverage Corp	0.432703
-NUE	Nucor Corp	0.423884
-HPE	Hewlett Packard Enterprise Co	0.417530
-PNC	PNC Financial Services Group Inc/The	0.417480
-JCI	Johnson Controls International plc	0.406742
-TGT	Target Corp	0.400433
-CIEN	Ciena Corp	0.389417
-MPWR	Monolithic Power Systems Inc	0.377875
-CMI	Cummins Inc	0.370108
-KEYS	Keysight Technologies Inc	0.343784
-CAH	Cardinal Health Inc	0.332598
-STT	State Street Corp	0.332195
-TER	Teradyne Inc	0.308333
-FIX	Comfort Systems USA Inc	0.291380
-AFL	Aflac Inc	0.289980
-WAB	Westinghouse Air Brake Technologies Corp	0.288696
-VTR	Ventas Inc	0.284294
-COHR	Coherent Corp	0.282900
-DAL	Delta Air Lines Inc	0.263264
-BIIB	Biogen Inc	0.239607
-CNC	Centene Corp	0.235732
-STLD	Steel Dynamics Inc	0.220671
-VTRS	Viatris Inc	0.204941
-NTAP	NetApp Inc	0.182020
-CASY	Casey's General Stores Inc	0.177569
-ADM	Archer-Daniels-Midland Co	0.174772
-DGX	Quest Diagnostics Inc	0.163163
-FLEX	Flex Ltd	0.158191
-NTRS	Northern Trust Corp	0.157368
-EIX	Edison International	0.145308
-CFG	Citizens Financial Group Inc	0.141673
-HST	Host Hotels & Resorts Inc	0.136456
-EXPD	Expeditors International of Washington Inc	0.134084
-PFG	Principal Financial Group Inc	0.127361
-INCY	Incyte Corp	0.119820
-DD	DuPont de Nemours Inc	0.116445
-JBHT	JB Hunt Transport Services Inc	0.109818
-NDSN	Nordson Corp	0.102718
-IEX	IDEX Corp	0.096577
-L	Loews Corp	0.095807
-AIZ	Assurant Inc	0.095676
-APA	APA Corp	0.090829
-EVRG	Evergy Inc	0.089937
-ECHO	EchoStar Corp	0.071510
-FRT	Federal Realty Investment Trust	0.060514
-IVZ	Invesco Ltd	0.056503
-BEN	Franklin Templeton Inc	0.050287
-DVA	DaVita Inc	0.029803
+AAPL	Apple Inc	11.128662
+MU	Micron Technology Inc	8.342203
+JNJ	Johnson & Johnson	5.478041
+AMD	Advanced Micro Devices Inc	4.813638
+GOOGL	Alphabet Inc	4.618829
+GOOG	Alphabet Inc	3.698756
+XOM	ExxonMobil Holdings Corp	3.446512
+CSCO	Cisco Systems Inc	3.180728
+INTC	Intel Corp	2.982873
+MRK	Merck & Co Inc	2.536644
+PANW	Palo Alto Networks Inc	2.415390
+KO	Coca-Cola Co/The	2.057690
+AMAT	Applied Materials Inc	1.979153
+LRCX	Lam Research Corp	1.966265
+UNH	UnitedHealth Group Inc	1.780906
+CAT	Caterpillar Inc	1.648399
+STX	Seagate Technology Holdings PLC	1.580305
+WDC	Western Digital Corp	1.542467
+RTX	RTX Corp	1.399453
+SNDK	Sandisk Corp	1.311775
+WELL	Welltower Inc	1.127243
+GS	Goldman Sachs Group Inc/The	1.118283
+MS	Morgan Stanley	1.115362
+KLAC	KLA Corp	1.023908
+ADI	Analog Devices Inc	0.941280
+VLO	Valero Energy Corp	0.939997
+C	Citigroup Inc	0.916533
+DELL	Dell Technologies Inc	0.754654
+MPC	Marathon Petroleum Corp	0.740508
+MRVL	Marvell Technology Inc	0.738603
+CVS	CVS Health Corp	0.714316
+LITE	Lumentum Holdings Inc	0.708266
+BMY	Bristol-Myers Squibb Co	0.704286
+CB	Chubb Ltd	0.699963
+PLD	Prologis Inc	0.698677
+BNY	Bank of New York Mellon Corp/The	0.692640
+PSX	Phillips 66	0.684147
+LMT	Lockheed Martin Corp	0.634350
+ROST	Ross Stores Inc	0.560068
+PH	Parker-Hannifin Corp	0.556419
+HWM	Howmet Aerospace Inc	0.552573
+TRV	Travelers Cos Inc/The	0.527145
+CSX	CSX Corp	0.526505
+SPG	Simon Property Group Inc	0.513185
+USB	US Bancorp	0.495116
+FDX	FedEx Corp	0.479900
+MAR	Marriott International Inc/MD	0.459669
+GLW	Corning Inc	0.455524
+PWR	Quanta Services Inc	0.452203
+GM	General Motors Co	0.448028
+TRGP	Targa Resources Corp	0.443320
+MNST	Monster Beverage Corp	0.442115
+HPE	Hewlett Packard Enterprise Co	0.434055
+NUE	Nucor Corp	0.421483
+PNC	PNC Financial Services Group Inc/The	0.415200
+JCI	Johnson Controls International plc	0.406021
+TGT	Target Corp	0.394126
+CIEN	Ciena Corp	0.387012
+MPWR	Monolithic Power Systems Inc	0.379573
+CMI	Cummins Inc	0.373980
+KEYS	Keysight Technologies Inc	0.346578
+CAH	Cardinal Health Inc	0.334715
+STT	State Street Corp	0.326126
+TER	Teradyne Inc	0.308640
+FIX	Comfort Systems USA Inc	0.297829
+AFL	Aflac Inc	0.291325
+WAB	Westinghouse Air Brake Technologies Corp	0.287744
+COHR	Coherent Corp	0.284872
+VTR	Ventas Inc	0.281658
+DAL	Delta Air Lines Inc	0.261681
+BIIB	Biogen Inc	0.237397
+CNC	Centene Corp	0.233493
+STLD	Steel Dynamics Inc	0.222089
+VTRS	Viatris Inc	0.200831
+NTAP	NetApp Inc	0.189294
+CASY	Casey's General Stores Inc	0.181271
+ADM	Archer-Daniels-Midland Co	0.175405
+FLEX	Flex Ltd	0.166899
+DGX	Quest Diagnostics Inc	0.165118
+NTRS	Northern Trust Corp	0.156162
+EIX	Edison International	0.147911
+CFG	Citizens Financial Group Inc	0.140497
+HST	Host Hotels & Resorts Inc	0.135323
+EXPD	Expeditors International of Washington Inc	0.131047
+PFG	Principal Financial Group Inc	0.127500
+DD	DuPont de Nemours Inc	0.115323
+INCY	Incyte Corp	0.115255
+JBHT	JB Hunt Transport Services Inc	0.108870
+NDSN	Nordson Corp	0.102081
+IEX	IDEX Corp	0.096815
+L	Loews Corp	0.095537
+AIZ	Assurant Inc	0.095059
+EVRG	Evergy Inc	0.090043
+APA	APA Corp	0.088184
+ECHO	EchoStar Corp	0.072991
+FRT	Federal Realty Investment Trust	0.060223
+IVZ	Invesco Ltd	0.056314
+BEN	Franklin Templeton Inc	0.049923
+DVA	DaVita Inc	0.029430
